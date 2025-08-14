@@ -1,0 +1,10 @@
+/gamerule keepInventory true
+/tp ~ ~15 ~
+/tp ~ ~100 ~
+/tp ~ ~15 ~
+/tp ~ ~100 ~
+/tp ~ ~500 ~
+/tp ~ ~6 ~
+/tp ~ ~1000 ~
+/kill
+/tp ~ ~50 ~

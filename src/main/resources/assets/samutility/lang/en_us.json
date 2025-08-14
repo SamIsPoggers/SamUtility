@@ -1,0 +1,9 @@
+{
+  "category.samutility": "SamUtility",
+  "key.samutility.open_config": "Open AutoMLG Config",
+
+  "screen.samutility.config.title": "Config",
+  "screen.samutility.auto_mlg": "AutoMLG",
+  "screen.samutility.enabled": "Enabled",
+  "screen.samutility.disabled": "Disabled"
+}

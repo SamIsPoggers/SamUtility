@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "samutility",
+  "version": "${version}",
+  "name": "SamUtility",
+  "description": "utitlity mod with different stuff.",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/samutility/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.samispoggers.samutility.client.SamUtilityClient"
+    ],
+    "main": [
+      "io.github.samispoggers.samutility.SamUtility"
+    ]
+  },
+  "mixins": [
+    "samutility.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
